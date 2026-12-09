@@ -267,6 +267,13 @@
   .dot.open { background: var(--amber); }
   .dot.done { background: var(--steel); }
 
+  /* Update box at the top of the content */
+  .cs-update { background: var(--petrol); color: var(--paper); }
+  .cs-update h2 { color: var(--paper); margin-top: 0.3rem; }
+  .cs-update .update-when { font-family: var(--display); font-weight: 700; font-stretch: 90%; color: var(--amber); margin: 0; }
+  .cs-update .cs-btn { background: var(--amber); color: var(--petrol); }
+  .cs-update .cs-btn:hover { background: var(--paper); color: var(--petrol); }
+
   /* Call to other owners */
   .owners { background: var(--paper); }
   .owners h2 { font-size: clamp(2.2rem, 5.5vw, 4rem); font-stretch: 120%; font-weight: 900; }

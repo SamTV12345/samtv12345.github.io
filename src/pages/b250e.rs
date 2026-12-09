@@ -191,6 +191,17 @@ pub fn B250ePage() -> impl IntoView {
             </header>
 
             <main>
+                <section class="cs-update">
+                    <div class="wrap measure reveal">
+                        <p class="update-when"><time datetime="2026-12-01">"Update vom 1. Dezember 2026"</time></p>
+                        <h2>"netzpolitik.org berichtet über meinen Fall"</h2>
+                        <p>"Im Artikel „Geplante Obsoleszenz: Wenn dein Auto keine Updates mehr bekommt“ bestätigt Mercedes gegenüber der Redaktion, dass mein Auto auch den Notruf verlieren wird, sobald das 2G-Netz 2028 abgeschaltet ist. Mir selbst hatte Mercedes auf dieselbe Frage nur geschrieben, es lägen keine Informationen vor, dass der Notruf nicht funktionieren würde."</p>
+                        <div class="links">
+                            <a class="cs-btn" href="https://netzpolitik.org/2026/geplante-obsoleszenz-wenn-dein-auto-keine-updates-mehr-bekommt/">"Artikel auf netzpolitik.org lesen"</a>
+                        </div>
+                    </div>
+                </section>
+
                 <section>
                     <div class="wrap measure">
                         <h2 class="reveal">"Sechs Antworten, keine Ursache"</h2>
@@ -210,10 +221,10 @@ pub fn B250ePage() -> impl IntoView {
                             <li class="reveal" style="--i:3"><span class="when">"17.09.2026, schriftlich"</span><s class="strike"><span>"Die Ursache ist nicht abschließend geklärt."</span></s></li>
                             <li class="reveal last" style="--i:4"><span class="when">"6. Oktober 2026"</span><q>"Derzeit nicht bekannt."</q></li>
                             <li class="reveal press" style="--i:5">
-                                <span class="when">"November 2026, gegenüber der Presse"</span>
+                                <span class="when">"November 2026, gegenüber netzpolitik.org"</span>
                                 <div>
                                     <s class="strike"><span>"Die Netzbetreiber unterstützen kein 2G mehr."</span></s>
-                                    <p class="note">"So begründete Mercedes den Ausfall auf die Anfrage eines Journalisten. Mir hatte Mercedes am 15. September schriftlich das Gegenteil mitgeteilt: Das 2G-Netz sei in Deutschland weiterhin verfügbar. Die Netzbetreiber schalten 2G erst 2028 ab, und mein Auto hat noch im Oktober über dieses Netz Daten an Mercedes gesendet."</p>
+                                    <p class="note">"So begründete Mercedes den Ausfall auf die Presseanfrage von "<a href="https://netzpolitik.org/2026/geplante-obsoleszenz-wenn-dein-auto-keine-updates-mehr-bekommt/">"netzpolitik.org"</a>". Mir hatte Mercedes am 15. September schriftlich das Gegenteil mitgeteilt: Das 2G-Netz sei in Deutschland weiterhin verfügbar. Die Netzbetreiber schalten 2G erst 2028 ab, und mein Auto hat noch im Oktober über dieses Netz Daten an Mercedes gesendet."</p>
                                 </div>
                             </li>
                         </ol>
@@ -258,6 +269,7 @@ pub fn B250ePage() -> impl IntoView {
                             <li class="reveal" style="--i:2"><time datetime="2026-11-02">"02.11.2026"</time><p>"Mercedes erklärt den Fall für abgeschlossen."</p></li>
                             <li class="reveal" style="--i:0"><time datetime="2026-11-11">"11.11.2026"</time><p>"Antrag bei der Universalschlichtungsstelle des Bundes. Mercedes nimmt an Verbraucherschlichtungen grundsätzlich nicht teil."</p></li>
                             <li class="key reveal" style="--i:1"><time datetime="2026-11-19">"19.11.2026"</time><p>"Förmliche Aufforderung an Mercedes mit Frist bis zum 21. Dezember 2026."</p></li>
+                            <li class="key reveal" style="--i:2"><time datetime="2026-12-01">"01.12.2026"</time><p><a href="https://netzpolitik.org/2026/geplante-obsoleszenz-wenn-dein-auto-keine-updates-mehr-bekommt/">"netzpolitik.org berichtet"</a>". Mercedes bestätigt dort, dass mit dem 2G-Aus 2028 auch der Notruf wegfällt."</p></li>
                         </ol>
                     </div>
                 </section>
@@ -265,7 +277,7 @@ pub fn B250ePage() -> impl IntoView {
                 <section>
                     <div class="wrap measure">
                         <h2 class="reveal">"Spätestens 2028 ist ohnehin Schluss"</h2>
-                        <p class="reveal" style="--i:1">"Selbst wenn Mercedes die Dienste heute wieder einschaltet: Das Modul in meinem Auto funkt nur über 2G, und die deutschen Netzbetreiber schalten 2G im Jahr 2028 ab. Die Telekom zum 30. Juni, Vodafone im September, O2 in der zweiten Jahreshälfte. Einen Nachfolger für das Modul gibt es laut Mercedes nicht, ein Umstieg auf 4G oder 5G sei nicht möglich."</p>
+                        <p class="reveal" style="--i:1">"Selbst wenn Mercedes die Dienste heute wieder einschaltet: Das Modul in meinem Auto funkt nur über 2G, und die deutschen Netzbetreiber schalten 2G im Jahr 2028 ab. Die Telekom zum 30. Juni, Vodafone im September, O2 in der zweiten Jahreshälfte. Einen Nachfolger für das Modul gibt es laut Mercedes nicht, ein Umstieg auf 4G oder 5G sei nicht möglich. Gegenüber netzpolitik.org hat Mercedes bestätigt, dass damit auch der Notruf wegfällt, denn er läuft über dasselbe Modul."</p>
                         <p class="reveal" style="--i:2">"Damit hat jedes vernetzte Auto dieser Generation ein eingebautes Verfallsdatum, das nicht der Käufer bestimmt, sondern der Hersteller und die Netzbetreiber."</p>
                     </div>
                 </section>
@@ -323,7 +335,7 @@ pub fn B250ePage() -> impl IntoView {
 
             <footer>
                 <div class="wrap">
-                    <p>"Stand: 25. November 2026. Diese Seite gibt meine persönliche Erfahrung wieder. Alle Tatsachen sind durch Schriftverkehr, Rechnungen und die Datenauskunft von Mercedes nach Art. 15 DSGVO belegt. Namen von Mitarbeitern nenne ich bewusst nicht."</p>
+                    <p>"Stand: 9. Dezember 2026. Diese Seite gibt meine persönliche Erfahrung wieder. Alle Tatsachen sind durch Schriftverkehr, Rechnungen und die Datenauskunft von Mercedes nach Art. 15 DSGVO belegt. Namen von Mitarbeitern nenne ich bewusst nicht."</p>
                     <p class="cs-legal">
                         <A href="/">"Startseite"</A>
                         <A href="/impressum">"Impressum"</A>
